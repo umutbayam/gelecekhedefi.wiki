@@ -1,0 +1,2 @@
+Welcome to the gelecekhedefi wiki!
+Benim bölümüm olan yazılım mühendisliğini seçme sebebimin en büyük etkeni gerek ülkemizde gerekse tüm dünyada yapay zekanın oldukça gelişmiş olması ve gelecekteki tüm gerçekleşecek olan olayların temelinde yapay zekanın olduğu gayet açıktır.Benim ise gelecekteki hedefim ülkemiz için gayet yararlı olabilecek uygulamalar geliştirmek veya ülkemizin savunma sanayilerinde başarılı bir yazılımcı olrak gerek araba üretme çalışmaları gerekse savnma sanayisinde görev alıp uluslararası bir yazılımcı olabilmek.
